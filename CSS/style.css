@@ -104,3 +104,37 @@ html{
     display: flex;
     gap: 10px;
 }
+
+/* For Mobile Phones */
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+        padding: 10px;
+       
+    }
+
+    h1{
+        font-weight: bold;
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    #question,#score{
+        font-size: 18px;
+    }
+
+    .optionbox{
+        width: 100%;
+        padding: 10px;
+        font-size: 16px;
+        display: flex;
+        gap: 20px;
+        flex-direction: column;
+        margin-bottom: 20px;
+    }
+
+    .btncontainer {
+        flex-direction: column;
+        gap:0px
+    }
+}
